@@ -1,0 +1,12 @@
+package exercise25;
+
+/**
+ *
+ * @author andrelauterjung
+ */
+public class EstoqueInsuficienteException extends RuntimeException {
+
+    public EstoqueInsuficienteException(String mensagem) {
+        super(mensagem);
+    }
+}
