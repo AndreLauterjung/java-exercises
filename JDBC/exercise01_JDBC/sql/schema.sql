@@ -1,0 +1,7 @@
+CREATE DATABASE IF NOT EXISTS estudo_jdbc;
+USE estudo_jdbc;
+
+CREATE TABLE pessoas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL
+);
