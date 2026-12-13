@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS exercicio02_jdbc_db;
+
+USE exercicio02_jdbc_db;
+
+CREATE TABLE pessoas(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(100) NOT NULL,
+	sobrenome VARCHAR(100) NOT NULL
+);
