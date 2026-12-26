@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS exercise07_jdbc_db;
+
+USE exercise07_jdbc_db;
+
+CREATE TABLE alunos (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(100) NOT NULL,
+	idade INT NOT NULL
+);
