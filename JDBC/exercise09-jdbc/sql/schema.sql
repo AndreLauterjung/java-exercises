@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS exercise09_jdbc_db;
+
+USE exercise09_jdbc_db;
+
+CREATE TABLE jogadores(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	nick VARCHAR(100) NOT NULL,
+	nivel INT NOT NULL 
+);
