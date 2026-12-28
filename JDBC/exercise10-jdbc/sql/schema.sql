@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS exercise10_jdbc_db;
+
+USE exercise10_jdbc_db;
+
+CREATE TABLE musicas(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	titulo VARCHAR(100) NOT NULL,
+	artista VARCHAR(100) NOT NULL 
+);
