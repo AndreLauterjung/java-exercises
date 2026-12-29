@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS exercise11_jdbc_db;
+
+USE exercise11_jdbc_db;
+
+CREATE TABLE cidades(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(100) NOT NULL,
+	uf VARCHAR(2) NOT NULL
+);
