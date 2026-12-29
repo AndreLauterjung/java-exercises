@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS exercise12_jdbc_db;
+
+USE exercise12_jdbc_db;
+
+CREATE TABLE notas(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	disciplina VARCHAR(100) NOT NULL,
+	valor INT NOT NULL
+);
+
