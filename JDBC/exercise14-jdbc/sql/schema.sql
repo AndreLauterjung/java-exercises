@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS exercise14_jdbc_db;
+
+USE exercise14_jdbc_db;
+
+CREATE TABLE favoritos(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	titulo VARCHAR(150) NOT NULL,
+	url VARCHAR(500) NOT NULL
+);
