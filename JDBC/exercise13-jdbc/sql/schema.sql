@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS exercise13_jdbc_db;
+
+USE exercise13_jdbc_db;
+
+CREATE TABLE hidratacao(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	ml INT NOT NULL
+);
