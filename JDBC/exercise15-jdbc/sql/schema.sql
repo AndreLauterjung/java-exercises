@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS exercise15_jdbc_db;
+
+USE exercise15_jdbc_db;
+
+CREATE TABLE checkins(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	repo VARCHAR(250) NOT NULL,
+	commits VARCHAR(500) NOT NULL
+);
+
