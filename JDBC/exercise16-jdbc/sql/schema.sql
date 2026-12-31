@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS exercise16_jdbc_db;
+
+USE exercise16_jdbc_db;
+
+CREATE TABLE tarefas(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	descricao VARCHAR(500) NOT NULL,
+	feita BOOL NOT NULL
+);
