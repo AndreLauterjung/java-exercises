@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS exercise17_jdbc_db;
+
+USE exercise17_jdbc_db;
+
+CREATE TABLE mensagens(
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	mensagem VARCHAR(2048) NOT NULL
+);
